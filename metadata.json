@@ -1,0 +1,6 @@
+{
+  "name": "A Escola dos 7 Cadernos",
+  "description": "Jogo 3D de terror educacional e sobrevivência em uma escola de dois andares com desafios de Geometria Espacial, Probabilidade e Estatística.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
